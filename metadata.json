@@ -1,0 +1,8 @@
+{
+  "name": "Test SSL",
+  "description": "3D Action RPG Online with 3 playable classes, 3 character slots per account, 66 unique skills (22 per class), realistic articulated 3D models, +15 gear enhancement, and real-time multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
